@@ -5,7 +5,6 @@
   "display": "standalone",
   "background_color": "#f2f5f9",
   "theme_color": "#10243a",
-  "description": "Aplicativo offline de preparação para Técnico de TI da UFMG.",
   "icons": [
     {
       "src": "icon-192.png",
