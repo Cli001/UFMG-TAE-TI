@@ -1,0 +1,21 @@
+{
+  "name": "UFMG TAE • Técnico de TI",
+  "short_name": "UFMG TI",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f2f5f9",
+  "theme_color": "#10243a",
+  "description": "Aplicativo offline de preparação para Técnico de TI da UFMG.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
